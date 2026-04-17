@@ -1,0 +1,11 @@
+name: MemoryInfo
+version: '${version}'
+
+main: cloudy.hi.memoryInfo.MemoryInfo
+api-version: '26.1.1'
+load: STARTUP
+
+authors: [ CloudyHi ]
+
+commnds:
+  meminfo:
